@@ -2,6 +2,8 @@
 
 I'm a **Software Engineer** with over **26 years of experience** in software development.
 
+Software Engineer · Lead developer of W3Panel, a free and open-source web hosting control panel written in Go · @W3Panel-Community
+
 I spent **14 years in the video game industry** as a **graphics artist and developer**, working on real-time graphics and interactive experiences, before moving toward **web development, client-server architectures, and distributed systems**.
 
 ---
