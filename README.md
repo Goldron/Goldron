@@ -18,6 +18,20 @@ Today, I design and build:
 
 ---
 
+## 🛠️ Current Project: W3Panel
+
+I'm the **lead developer of [W3Panel](https://github.com/W3Panel-Community/w3panel)**, a free and open-source web hosting control panel for **Debian 13** and **Ubuntu 26.04**, written in **Go** and developed by **Siladel**.
+
+- 🌐 Sites: PHP, WordPress, Node.js, Python, static, reverse proxy
+- 🗄️ Databases: MariaDB, PostgreSQL, SQLite
+- 🔒 Security: ModSecurity with OWASP CRS, ClamAV, Let's Encrypt
+- ⚙️ Automation: REST API and command-line tool
+- 📜 License: GPL-3.0
+
+➡️ [W3Panel-Community](https://github.com/W3Panel-Community) · [Releases](https://github.com/W3Panel-Community/w3panel/releases)
+
+---
+
 ## 📫 Let's Connect
 
 I'm always interested in discussing software engineering, open-source projects, architecture, and innovative technologies.
